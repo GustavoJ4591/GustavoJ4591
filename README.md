@@ -91,9 +91,12 @@ style="padding-right: 10px;"
 src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
 />
 
+<br clear="left"/>
+
 ---
 
 ## 🚀 Projeto em Destaque
 
-**Sistema de Automação de Atendimento via WhatsApp**  
+**Sistema de Automação de Atendimento via WhatsApp**
+
 Solução ponta a ponta desenvolvida para centralizar triagem técnica, roteamento regional de chamados e gestão de atendimento via WhatsApp. Inclui máquina de estados, parser NLP com validações técnicas, modo proxy bidirecional entre cliente e consultor, persistência completa em PostgreSQL e painel administrativo em React.
